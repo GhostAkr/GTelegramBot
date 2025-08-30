@@ -1,0 +1,15 @@
+# Macos
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Python
+*venv/
+*__pycache__/
+
+# Environment variables
+.env
+
+# 3rd party output
+.coverage
